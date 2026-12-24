@@ -1,2 +1,2 @@
 
-![Project Image](./assets/Likedin.png)
+![Project Image](./assets/Linkedin_banner.png)
